@@ -1,0 +1,20 @@
+[project]
+name = "bap-eval"
+version = "0.1.0"
+description = "Bias, Accuracy, and Politeness evaluation scripts for LLMs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "python-dotenv",
+  "requests",
+  "vaderSentiment",
+  "transformers",
+  "torch",
+  "pandas",
+  "matplotlib",
+  "numpy",
+]
+
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
