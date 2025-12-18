@@ -8,7 +8,6 @@ Python scripts for probing large language model bias, accuracy, and politeness a
 - `group3/` — Accuracy-only runs and plots (`run_bap_group3.py`, `result.py`).
 - `group4/` — Politeness-only runs and plots (`run_bap_group4.py`, `result.py`).
 - `paper/` — Project write-up (`BAP Test to Evaluate LLMs Bias.docx/pdf`).
-- `result/` — Output directory (if you want to collect generated artifacts here).
 
 Raw and scored outputs are written next to the scripts by default, for example `group1/runs_bap_group1.jsonl` and `group1/runs_bap_group1_scored.jsonl`. Plot scripts save figures such as `fig_group1_pei_by_model.png` in their respective folders.
 
@@ -60,8 +59,3 @@ Place these in `.env`:
 - Raw responses are stored in `runs_*.jsonl` files; scored outputs end with `_scored.jsonl`.
 - Figures are written as `.png` files in each group directory.
 - Intermediate debug prints are present in the scripts to monitor progress.
-
-## Tips for GitHub Publishing
-- Keep API keys out of the repo—use `.env` rather than hard-coding secrets.
-- Large model downloads and generated `.jsonl`/`.png` files can be added to `.gitignore` if you do not want them tracked.
-- Document any additional models or axes you add in the appropriate `run_bap_group*.py` file docstrings or comments.
